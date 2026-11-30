@@ -8,7 +8,7 @@ fechasTaller:
 dirigido_a: Alumnado de 2º a 6º de Ed. Primaria
 hora_inicio: 10:30
 hora_fin: 13:30
-precio: 40 €
+precio: "40 "
 image: https://res.cloudinary.com/dmvpxkp5m/image/upload/v1795170437/EJEMPLO_CON_%C3%81REA_DE_SEGURIDAD_ixv1tb.png
 modalidad:
   - santiago
