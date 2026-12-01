@@ -25,7 +25,10 @@ En este proyecto creativo os invitamos a convertiros en comunicadores activos. A
 
 🚀 I**nicio el día 14 de septiembre** 
 
-📅 **Fechas:** 14/09, 21/09, 05/10, 19/10, 02/11, 16/11, 30/11, 14/12
+📅 **Fechas:** 
+
+* Primer trimestre:14/09, 21/09, 05/10, 19/10, 02/11, 16/11, 30/11, 14/12
+* Segundo trimestre: 11/01, 18/01, 01/02, 15/02, 01/03, 15/03.
 
 ⏰ **Horario:** 19:00 a 20:30
 
