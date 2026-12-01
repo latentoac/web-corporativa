@@ -26,10 +26,12 @@ Abrimos un espacio donde la curiosidad se convierte en motor, la creatividad en 
 
 * **Alumnado de 2º a 3º de E.P.** **Miércoles con carácter quincenal**. 
 
-  * Fecha del primer trimestre: 16/09, 23/09, 07/10, 21/10, 04/11, 18/11, 02/12 y 16/12
+  * Fecha del primer trimestre: 16/09, 23/09, 07/10, 21/10, 04/11, 18/11, 02/12 y 16/12.
+  * Fechas del segundo trimestre: 13/01, 20/01, 03/02, 17/02, 03/03, 17/03.
 * **Alumnado de 4º E.P. Lunes con carácter quincenal.** 
 
   * Fechas del primer trimestre: 21/09, 05/10, 19/10, 02/11, 16/11, 30/11 y 14/12.
+  * Fechas del segundo trimestre: 11/01, 18/01, 01/02, 15/02, 01/03, 15/03.
 
 ⏰ **Horario:** 17:45 a 18:45
 
