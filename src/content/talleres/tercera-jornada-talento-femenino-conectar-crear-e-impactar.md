@@ -8,7 +8,7 @@ fechasTaller:
 dirigido_a: Chicas con altas capacidades de 12 a 15 años
 hora_inicio: 11:00
 hora_fin: 18:00
-precio: 50 €
+precio: "50 "
 image: https://res.cloudinary.com/dmvpxkp5m/image/upload/v1796381549/image_1_fukdzd.png
 modalidad:
   - santiago
