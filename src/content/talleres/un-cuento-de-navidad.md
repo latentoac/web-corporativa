@@ -12,7 +12,7 @@ precio: "35"
 image: https://res.cloudinary.com/dmvpxkp5m/image/upload/v1795184214/EJEMPLO_CON_%C3%81REA_DE_SEGURIDAD_3_muazoi.png
 modalidad:
   - coruna
-inscription_url: https://tienda.latentoac.com/?post_type=product&p=3274&preview=true
+inscription_url: https://tienda.latentoac.com/wp-admin/post.php?post=3274&action=edit
 fecha_limite_inscripcion: 2026-12-18
 publicado: true
 ---
