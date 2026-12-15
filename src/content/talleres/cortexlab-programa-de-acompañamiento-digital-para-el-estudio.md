@@ -47,6 +47,4 @@ Información e inscripciones
 
 Viernes 15 de enero · 12:00 h Una sesión informativa donde hablaremos del programa, resolveremos dudas y explicaremos el nuevo funcionamiento de CORTEXLAB.
 
-👉 Para asistir a la sesión o reservar plaza en el programa inscríbete a través del siguiente formulario. 
-
-\     **  https://forms.gle/uGjekLwERnSKWNYY8**
+👉 Para asistir a la sesión o reservar plaza en el programa inscríbete a través del siguiente formulario.  **https://forms.gle/uGjekLwERnSKWNYY8**
