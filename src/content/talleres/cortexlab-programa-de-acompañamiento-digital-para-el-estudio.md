@@ -10,6 +10,8 @@ modalidad:
 fecha_limite_inscripcion: 2027-01-20
 publicado: true
 ---
+### Cortexlab
+
 Programa psicoeducativo dentro de Latento Conecta dirigido a alumnado preadolescente diseñado para mejorar su bienestar, hábitos de estudio y uso responsable de la tecnología.
 
 A través de un entorno digital seguro, los participantes trabajan de forma autónoma y acompañada aspectos clave como la motivación, la organización del tiempo, las técnicas de estudio y la gestión de distractores.
@@ -40,12 +42,10 @@ Se realizará una sesión online con la familia que se marcará una vez iniciado
 
 Información e inscripciones
 
-📅 Sesión online gratuita de presentación para familias
+### 📅 Sesión online gratuita de presentación para familias
 
+Viernes 15 de enero · 12:00 h Una sesión informativa donde hablaremos del programa, resolveremos dudas y explicaremos el nuevo funcionamiento de CORTEXLAB.
 
+👉 Para asistir a la sesión o reservar plaza en el programa inscríbete a través del siguiente formulario. 
 
-Viernes 16 de enero · 12:00 h Una sesión informativa donde presentaremos el programa, resolveremos dudas y explicaremos el funcionamiento de CORTEXLAB.
-
-
-
-👉 Para asistir a la sesión o reservar plaza en el programa inscríbete a través del siguiente formulario. (PLAZO DE INSCRIPCIÓN  DE CHARLA DE PRESENTACIÓN FINALIZADO)
+\     **  https://forms.gle/uGjekLwERnSKWNYY8**
