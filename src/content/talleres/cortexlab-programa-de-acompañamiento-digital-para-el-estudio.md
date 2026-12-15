@@ -5,6 +5,7 @@ date: 2026-12-15
 fechasTaller: []
 dirigido_a: alumnado de 5º, 6º de Ed. Primaria y 1º E.S.O.
 precio: "240"
+image: https://res.cloudinary.com/dmvpxkp5m/image/upload/v1797348307/CortexLab__Espacio_digital_creativo_oc3u3o.png
 modalidad:
   - online
 fecha_limite_inscripcion: 2027-01-20
