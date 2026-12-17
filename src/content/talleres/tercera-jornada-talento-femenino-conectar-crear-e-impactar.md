@@ -14,7 +14,7 @@ modalidad:
   - santiago
 inscription_url: "https://tienda.latentoac.com/producto/talento-femenino-3/ "
 fecha_limite_inscripcion: 2026-12-16
-publicado: true
+publicado: false
 ---
 ### Tercera Jornada Talento Femenino: Conectar, Crear e Impactar
 
