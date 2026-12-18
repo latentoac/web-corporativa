@@ -14,7 +14,7 @@ modalidad:
   - coruna
 inscription_url: https://tienda.latentoac.com/producto/especialfamiliasnavidad/
 fecha_limite_inscripcion: 2026-12-18
-publicado: true
+publicado: false
 ---
 ### Cosas que pasan en diciembre
 
